@@ -15,15 +15,15 @@
 # vendor/
 
 # .env file
-.env
 
 # Go build cache
 .cache/
 
 # IDE specific files
-.vscode/
 .idea/
 
 # App results
 tmp/
 uploads/
+config.bat
+node_modules
